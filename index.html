@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#101010">
-  <meta name="description" content="Приложения cveloy102 для Android, Windows и macOS и инструменты для своего сервера. Страницы проектов, инструкции и релизы.">
+  <meta name="description" content="Приложения cveloy102 для Android, Windows, macOS и Linux. Инструменты для своего сервера. Страницы проектов, инструкции и релизы.">
   <title>cveloy102 — каталог приложений</title>
   <link rel="icon" href="assets/favicon.png" type="image/png">
   <link rel="stylesheet" href="styles.css">
@@ -37,6 +37,7 @@
             <button type="button" aria-pressed="true" aria-controls="feature-buds">Buds 5</button>
             <button type="button" aria-pressed="false" aria-controls="feature-autoturn">AutoTurn</button>
             <button type="button" aria-pressed="false" aria-controls="feature-drop">DROP</button>
+            <button type="button" aria-pressed="false" aria-controls="feature-buferturn">BuferTURN</button>
           </div>
         </div>
         <div class="display" aria-live="polite">
@@ -59,22 +60,37 @@
             </div>
             <figcaption><strong>DROP</strong><a href="https://cveloy102.github.io/hl100-drop/">Страница проекта</a></figcaption>
           </figure>
+          <figure class="feature" id="feature-buferturn" hidden>
+            <div class="stage stage-buferturn">
+              <img src="buferturn-app/windows.png" width="540" height="664" loading="lazy" alt="BuferTURN на Windows с демонстрационной ссылкой, текстом и миниатюрой изображения.">
+              <img src="buferturn-app/android.png" width="1080" height="2050" loading="lazy" alt="Лента BuferTURN на Android.">
+            </div>
+            <figcaption><strong>BuferTURN</strong><a href="buferturn-app/">Страница проекта</a></figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
     <section class="catalog shell" id="catalog" aria-labelledby="catalog-title">
       <div class="catalog-top">
-        <div class="catalog-heading"><h2 id="catalog-title">Каталог</h2><span class="result-count" role="status" aria-atomic="true">9 продуктов</span></div>
+        <div class="catalog-heading"><h2 id="catalog-title">Каталог</h2><span class="result-count" role="status" aria-atomic="true">10 продуктов</span></div>
         <div class="filters" role="group" aria-label="Фильтр по платформе" data-filter-controls hidden>
           <button type="button" data-filter="all" aria-pressed="true">Все</button>
           <button type="button" data-filter="android" aria-pressed="false">Android</button>
           <button type="button" data-filter="windows" aria-pressed="false">Windows</button>
           <button type="button" data-filter="macos" aria-pressed="false">macOS</button>
+          <button type="button" data-filter="linux" aria-pressed="false">Linux</button>
           <button type="button" data-filter="ubuntu" aria-pressed="false">Ubuntu</button>
         </div>
       </div>
       <div class="products">
+        <article class="product" id="buferturn" data-platforms="android windows macos linux ubuntu">
+          <div class="product-main">
+            <div class="product-copy"><p class="platform">Android · Windows · macOS · Linux</p><h3>BuferTURN</h3><p>Вставьте ссылку на компьютере и откройте её на телефоне. Текст и PNG тоже попадают в общую ленту через ваш сервер.</p></div>
+            <div class="mini mini-window" aria-hidden="true"><img src="buferturn-app/windows.png" width="540" height="664" loading="lazy" alt=""></div>
+          </div>
+          <div class="links"><a href="buferturn-app/">Страница проекта</a><a href="buferturn-app/#install">Выбрать сборку</a><a href="buferturn-app/#server">Свой сервер</a></div>
+        </article>
         <article class="product" id="autoturn" data-platforms="android macos">
           <div class="product-main">
             <div class="product-copy"><p class="platform">Android · macOS</p><h3>AutoTurn VPN</h3><p>Дома трафик идёт напрямую. При выходе из домашней сети приложение само включает ваш VPN.</p></div>
