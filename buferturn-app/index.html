@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="BuferTURN: передавайте ссылки, текст и PNG между Android, Windows, macOS и Linux через свой HTTPS-сервер. Скачать приложения и подключить устройства.">
+  <title>BuferTURN · Общий буфер обмена для телефона и компьютера</title>
+  <link rel="canonical" href="https://cveloy102.github.io/buferturn-app/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="BuferTURN · Общий буфер обмена">
+  <meta property="og:description" content="Ссылки, текст и PNG между Android, Windows, macOS и Linux через свой сервер.">
+  <meta property="og:url" content="https://cveloy102.github.io/buferturn-app/">
+  <meta property="og:image" content="https://cveloy102.github.io/buferturn-app/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Лента BuferTURN на macOS и Android с демонстрационными записями">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="copies.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../product.css">
+  <link rel="stylesheet" href="buferturn.css">
+  <script src="gallery.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="wordmark" href="../#buferturn" aria-label="cveloy102, каталог приложений">cveloy102<span aria-hidden="true">_</span></a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="../#buferturn">Каталог</a>
+        <a href="#install" class="nav-install">Скачать</a>
+        <a class="github-link" href="https://github.com/cveloy102/buferturn-app">GitHub</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell project-hero" aria-labelledby="product-title">
+      <div class="intro">
+        <p class="platform">BuferTURN · 1.0.0</p>
+        <h1 id="product-title">Один буфер для всех устройств<span class="accent">.</span></h1>
+        <p class="lead">Вставьте ссылку в BuferTURN на компьютере и откройте её одним касанием на телефоне. В ту же ленту можно отправить текст или PNG.</p>
+        <div class="project-actions">
+          <a class="primary" href="#install">Скачать приложение</a>
+          <a class="text-action" href="#start">Как подключиться</a>
+        </div>
+        <p class="server-note">Для обмена нужен свой <a href="#server">HTTPS-сервер</a>.</p>
+      </div>
+      <figure class="workbench" aria-label="Снимки интерфейса BuferTURN">
+        <div class="workbench-bar" data-gallery hidden>
+          <span class="small-label" id="gallery-label">Компьютер</span>
+          <div class="segments" role="group" aria-labelledby="gallery-label">
+            <button type="button" aria-pressed="true" aria-controls="desktop" data-os="windows">Windows</button>
+            <button type="button" aria-pressed="false" aria-controls="desktop" data-os="macos">macOS</button>
+            <button type="button" aria-pressed="false" aria-controls="desktop" data-os="linux">Linux</button>
+          </div>
+        </div>
+        <div class="stage preview-pair">
+          <a id="desktop" href="windows.png">
+            <img src="windows.png" width="540" height="664" alt="Увеличить снимок ленты BuferTURN на Windows">
+          </a>
+          <a href="android.png">
+            <img src="android.png" width="1080" height="2050" alt="Увеличить снимок ленты BuferTURN на Android">
+          </a>
+        </div>
+        <figcaption>
+          <span>Тестовые записи</span>
+          <span class="systems" aria-live="polite">Windows + Android</span>
+        </figcaption>
+        <noscript><div class="links"><a href="macos.png">Снимок macOS</a><a href="linux.png">Снимок Linux (тестовая сборка)</a></div></noscript>
+      </figure>
+    </section>
+
+    <section class="shell project-section" id="install" aria-labelledby="downloads">
+      <div class="section-heading">
+        <h2 id="downloads">Скачать</h2>
+        <a class="text-action" href="https://github.com/cveloy102/buferturn-app/releases/tag/v1.0.0">Релиз 1.0.0 на GitHub</a>
+      </div>
+      <div class="download-grid">
+        <article>
+          <h3>Android</h3>
+          <p>Android 8.0 и новее</p>
+          <a class="primary" href="https://github.com/cveloy102/buferturn-app/releases/download/v1.0.0/BuferTURN-1.0.0-android.apk">Скачать APK</a>
+        </article>
+        <article>
+          <h3>Windows</h3>
+          <p>Windows 10 и 11 · x64</p>
+          <a class="primary" href="https://github.com/cveloy102/buferturn-app/releases/download/v1.0.0/BuferTURN-1.0.0-windows-x64-setup.exe">Скачать EXE</a>
+        </article>
+        <article>
+          <h3>macOS</h3>
+          <p>macOS 13+ · Intel и Apple Silicon</p>
+          <a class="primary" href="https://github.com/cveloy102/buferturn-app/releases/download/v1.0.0/BuferTURN-1.0.0-macos-universal.dmg">Скачать DMG</a>
+        </article>
+        <article>
+          <h3>Linux</h3>
+          <p>Debian, Ubuntu и Kali · GTK</p>
+          <a class="primary" href="https://github.com/cveloy102/buferturn-app/releases/download/v1.0.0/BuferTURN-1.0.0-linux-all.deb">Скачать DEB</a>
+        </article>
+      </div>
+      <div class="install-notes">
+        <p><strong>macOS.</strong> Перетащите BuferTURN из образа в «Программы». Обновляйте вручную. У сборки нет подписи Developer ID и нотариализации Apple. На Apple Silicon (ARM64) запуск приложения и 38 тестов проверили только <a href="https://github.com/cveloy102/buferturn-app/actions/runs/49858006365/job/153874618352">автоматически</a>, без проверки обмена на физическом Mac.</p>
+        <p><strong>Windows.</strong> Установщик без подписи Authenticode. SmartScreen может показать предупреждение. Перед установкой сверьте контрольные суммы и не отключайте защиту системы.</p>
+      </div>
+      <div class="links project-links">
+        <a href="https://github.com/cveloy102/buferturn-app/releases/download/v1.0.0/SHA256SUMS.txt">SHA-256 · Android, Windows, Linux и сервер</a>
+        <a href="https://github.com/cveloy102/buferturn-app/releases/download/v1.0.0/SHA256SUMS-macos.txt">SHA-256 · macOS</a>
+        <a href="https://github.com/cveloy102/buferturn-app#установка-и-обновление">Установка и обновление</a>
+      </div>
+    </section>
+
+    <section class="shell project-section" id="start" aria-labelledby="get-started">
+      <h2 id="get-started">Отправьте первую ссылку</h2>
+      <ol class="start-grid">
+        <li id="server">
+          <h3>Подготовьте сервер</h3>
+          <p>Узнайте HTTPS-адрес сервера BuferTURN у администратора или разверните свой сервер через Docker Compose или systemd.</p>
+          <div class="links"><a href="https://github.com/cveloy102/buferturn-app/blob/main/docs/SELF-HOST.md">Инструкция</a><a href="https://github.com/cveloy102/buferturn-app/releases/download/v1.0.0/BuferTURN-1.0.0-server.zip">Сервер ZIP</a></div>
+        </li>
+        <li>
+          <h3>Свяжите устройства</h3>
+          <p>Создайте приглашения у себя через <code>server/pair.html</code>. Администратору передайте только отпечатки. В «Подключить устройство» укажите адрес сервера и свой одноразовый код <code>ct2</code> для каждого устройства.</p>
+        </li>
+        <li>
+          <h3>Вставьте ссылку</h3>
+          <p>Скопируйте адрес, откройте ленту на компьютере и нажмите Ctrl+V или ⌘V на Mac. На Android коснитесь ссылки, чтобы её открыть. Удерживайте, чтобы скопировать.</p>
+        </li>
+      </ol>
+      <p class="privacy">В ленту попадает только то, что вы добавили сами. Приложение шифрует запись перед отправкой. На другом устройстве она появится в ленте, но не заменит содержимое системного буфера.</p>
+      <div class="links project-links"><a href="https://github.com/cveloy102/buferturn-app#вопросы">Частые вопросы</a><a href="https://github.com/cveloy102/buferturn-app/releases">Все релизы</a></div>
+    </section>
+  </main>
+  <footer><div class="shell foot"><a class="wordmark" href="../#buferturn" aria-label="cveloy102, каталог приложений">cveloy102<span aria-hidden="true">_</span></a><a class="foot-link" href="../#buferturn">Все приложения</a></div></footer>
+</body>
+</html>
